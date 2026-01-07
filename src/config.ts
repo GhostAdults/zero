@@ -1,12 +1,12 @@
 const config = {
   github: {
-    username: 'chanshiyucx',
+    username: 'GhostAdults',
     repository: 'blog',
-    token: ['ghp_GVv1ylf0v2zNK9gr', 'OU3LD9UTc2h4Hk2I0pO4'],
+    token: ['cdc851c5857375088d0', '657f103d83d7e882e7da8'],
   },
   leancloud: {
-    appId: 'LjOwR4ELEqbauKvtQbwq5TUw-MdYXbMMI',
-    appKey: 'BOSFJ49ohbGctgn4zvJE9VN6',
+    appId: '6ykPYl3VEn9vBksWtays5Po9-MdYXbMMI',
+    appKey: 'GnhLbSWWX9BIkSufGwED0ajt',
     serverURL: 'https://api.chanshiyu.com',
   },
   contact: {
@@ -18,11 +18,11 @@ const config = {
     blog: 'https://chanshiyu.gitbook.io/blog',
   },
   gitalk: {
-    clientID: '864b1c2cbc4e4aad9ed8',
-    clientSecret: '288ee5039cf42253b83b5c40cf0cf38770f3213a',
+    clientID: '236ed4e615524ddd6901',
+    clientSecret: 'ce75e90a23bc75f3ab4574414cd4fde26fd83113',
     repo: 'comment',
-    owner: 'chanshiyucx',
-    admin: ['chanshiyucx'],
+    owner: 'GhostAdults',
+    admin: ['GhostAdults'],
     distractionFreeMode: false,
   },
 }
